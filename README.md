@@ -3,7 +3,7 @@
 <img align="right" width="400" alt="coding" src="https://raw.githubusercontent.com/punitkmryh/punitkmryh/master/Developer.gif" />
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=007umesh&label=Profile%20views&color=0e75b6&style=flat" alt="007umesh" /> </p>
 
-- 🌱 I’m currently learning **Web Development**
+- 🌱SDET tester focused on automation and product quality
 
 - 📫 How to reach me **umeshsgowda770@gmail.com**
 
