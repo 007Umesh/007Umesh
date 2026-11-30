@@ -9,8 +9,6 @@
 
 - 🌱 Currently building an automation framework with **Python, Playwright and pytest** (Page Object Model, fixtures, UI + API tests for e-commerce flows)
 
-- 🧰 Experienced with **Java, Selenium, TestNG, Maven** frameworks on real e-commerce projects
-
 - ⚙️ Learning **Rest Assured, GitHub Actions (CI/CD), Docker, Allure reporting**
 
 - 📫 How to reach me **umeshsgowda770@gmail.com**
